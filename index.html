@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Available Courses</h1>
+<div id="courses">
+{% for c in courses %}
+<div class="card">
+<h3>{{ c.title }}</h3>
+<p>{{ c.description }}</p>
+<button onclick="openCourse({})">Open</button>
+</div>
+
+</div>
+<script src="/static/app.js"></script>
+{% endfor %}
